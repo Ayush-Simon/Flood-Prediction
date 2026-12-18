@@ -1,5 +1,9 @@
 # NYC Flood Watch: urban flood depth prediction and early warning
 
+![NYC Flood Watch project preview](https://raw.githubusercontent.com/Ayush-Simon/simonfolio/main/public/desktop/flood-risk.webp)
+
+**How early can a street flood be detected?** This research prototype compares rainfall forecasts with measurements at 27 sensors. [Run the dashboard](#run-the-dashboard) and choose **Past storms** to replay an event. See the [results](#main-results-test-storms-julyoctober-2026) for the trade-off between lead time and false alarms. For research use only.
+
 Final-year B.Tech project. Predicts street flooding in New York City from rainfall, using the two-stage
 method of Huang, Hong & Sun (2025), *Urban flood depth prediction using an improved LSTM model incorporating
 precipitation forecasting* (Natural Hazards), and shows it on a live, map-based dashboard.
